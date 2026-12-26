@@ -1,0 +1,10 @@
+name: ara4622
+version: 0.1.0
+authors:
+  - allyxzs
+description: "3D Printing Chronicler — 3d printing chronicler with timeline, milestones, notes and retrospective (ARA 4622, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4622:
+    main: src/main.cr
